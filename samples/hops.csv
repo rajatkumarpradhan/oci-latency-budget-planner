@@ -1,0 +1,7 @@
+name,p50_ms,p95_ms,samples
+edge-tls,18,32,12000
+api-gateway,24,61,12000
+auth-service,35,120,9000
+catalog-db,41,180,9500
+payments-api,88,420,7000
+search-index,52,240,11000

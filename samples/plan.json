@@ -1,0 +1,6 @@
+{
+  "name": "checkout-p95",
+  "target_p95_ms": 700,
+  "draws": 20000,
+  "seed": 7
+}
